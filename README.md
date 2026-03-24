@@ -9,7 +9,16 @@ composer require tinx/media-cleaner
 ```bash
 composer require tinx/media-cleaner
 ```
+## Appendix
+Remember to protect the media folder with this nginx code. This code will prevent from executing the files in the folders.
 
+```bash
+# Learn more here: https://sansec.io/research/magento-polyshell
+
+location ~* ^/(?:pub/)?media/custom_options {
+    return 403;
+}
+```
 
 ## Contributing
 
