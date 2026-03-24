@@ -1,0 +1,30 @@
+{
+  "name": "lotsofpixels/module-media-cleaner-magento2",
+  "description": "Clean Media folder from malware files with a cron",
+  "require": {
+    "php": "~8.0|~8.1|~8.2|~8.3|~8.4"
+  },
+  "type": "magento2-module",
+
+  "version": "1.0.0",
+
+  "license": [
+    "OSL-3.0",
+    "AFL-3.0"
+  ],
+  "authors": [
+    {
+      "name": "Rene Donkers",
+      "email": "rene@lotsofpixels.io",
+      "role": "Development Leader"
+    }
+  ],
+  "autoload": {
+    "files": [
+      "registration.php"
+    ],
+    "psr-4": {
+      "Tinx\\MediaCleaner\\": ""
+    }
+  }
+}
